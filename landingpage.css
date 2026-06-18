@@ -1,0 +1,220 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background-color: #fce8f4;
+            font-family: 'League Spartan', Arial, sans-serif;
+            color: #222;
+        }
+
+        /* HEADER */
+        header {
+            background-color: #f7358a;
+            padding: 0 40px;
+            height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .header-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+        .header-logo-circulo {
+            width: 44px;
+            height: 44px;
+            background-color: #f0a0c0;
+            border-radius: 50%;
+            border: 2px solid white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            color: white;
+        }
+        .header-logo span {
+            color: white;
+            font-size: 22px;
+            font-weight: 900;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 700;
+            margin-left: 30px;
+        }
+
+        /* HERO */
+        .hero {
+            background-color: #f7358a;
+            padding: 60px 40px 80px;
+            display: flex;
+            align-items: center;
+            gap: 60px;
+        }
+        .hero-foto {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background-color: #f0a0c0;
+            border: 5px solid #f0a0c0;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+        .hero-foto img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .hero-foto-placeholder {
+            font-size: 60px;
+            color: white;
+        }
+        .hero-info h1 {
+            
+            font-weight: 900;
+            color: white;
+            line-height: 1;
+            margin-bottom: 10px;
+        }
+        .hero-info h2 {
+            font-size: 18px;
+            font-weight: 700;
+            color: white;
+            margin-bottom: 6px;
+        }
+        .hero-info p {
+            font-size: 15px;
+            color: rgba(255,255,255,0.85);
+        }
+
+        /* MAIN */
+        main {
+            width: 90%;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 60px 0;
+        }
+
+        /* SOBRE MI */
+        .seccion {
+            margin-bottom: 50px;
+        }
+        .seccion-titulo {
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: #f7358a;
+            margin-bottom: 14px;
+        }
+        .seccion h3 {
+            font-size: 28px;
+            font-weight: 900;
+            color: #222;
+            margin-bottom: 16px;
+        }
+        .seccion p {
+            font-size: 16px;
+            color: #555;
+            line-height: 1.7;
+            max-width: 680px;
+        }
+
+        /* SOBRE EL PROYECTO */
+        .proyecto-card {
+            background-color: white;
+            padding: 36px;
+            display: flex;
+            gap: 40px;
+            align-items: flex-start;
+        }
+        .proyecto-info {
+            flex: 1;
+        }
+        .proyecto-info h3 {
+            font-size: 28px;
+            font-weight: 900;
+            color: #222;
+            margin-bottom: 10px;
+        }
+        .proyecto-info p {
+            font-size: 15px;
+            color: #555;
+            line-height: 1.7;
+            margin-bottom: 24px;
+        }
+        .proyecto-links {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            font-size: 14px;
+            font-weight: 700;
+            text-decoration: none;
+            font-family: 'League Spartan', Arial, sans-serif;
+        }
+        .btn-fucsia {
+            background-color: #f7358a;
+            color: white;
+        }
+        .btn-outline {
+            border: 2px solid #f7358a;
+            color: #f7358a;
+            background: transparent;
+        }
+        .proyecto-preview {
+            width: 260px;
+            flex-shrink: 0;
+        }
+        .proyecto-preview-img {
+            width: 100%;
+            height: 180px;
+            background-color: #f0a0c0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .proyecto-preview-img span {
+            font-size: 36px;
+            color: white;
+        }
+        .proyecto-label {
+            background-color: #f7358a;
+            color: white;
+            font-size: 12px;
+            font-weight: 700;
+            padding: 6px 14px;
+            text-align: center;
+        }
+
+        /* DIVIDER */
+        .divider {
+            height: 3px;
+            background-color: #f7358a;
+            width: 60px;
+            margin-bottom: 20px;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #f7358a;
+            height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 50px;
+        }
+        footer span {
+            color: white;
+            font-size: 15px;
+            font-weight: 700;
+        }
